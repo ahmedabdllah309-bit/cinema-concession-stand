@@ -17,7 +17,7 @@ import streamlit as st
 
 DATA_FILE = "data.json"
 LOW_STOCK = 10
-SITE_URL = "https://cinema-concession-stand.streamlit.app"
+SITE_URL = st.context.headers.get("Origin") or "https://ahmedabdllah309-bit-cinema-concession-stand-app-sas7uk.streamlit.app"
 ICONS = {"Popcorn": "🍿", "Cola": "🥤", "Nachos": "🧀", "Water": "💧", "Chocolate": "🍫"}
 
 DEFAULT_DATA = {
